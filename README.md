@@ -14,8 +14,7 @@ This project demonstrates front-end development skills, DOM manipulation, and cl
 
 ---
 
-## 📂 Project Structure
-# calculator-app
+
 
 🛠️ Technologies Used
 - HTML5 for structure
